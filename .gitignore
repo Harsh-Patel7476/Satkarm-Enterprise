@@ -1,0 +1,21 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local database & sensitive Google Sheets webhook config
+# (server.py automatically recreates satkarm.db on startup)
+satkarm.db
+satkarm.db-journal
+google_sheets_config.json
+
+# Generated spreadsheet exports (if any)
+*.xlsx
+*.csv
+
+# IDE & OS temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
